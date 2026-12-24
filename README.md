@@ -41,7 +41,7 @@ The signed statement tying these keys to Luca's accounts and domains is at [proo
 | `pgp.asc` | Armored PGP public key (served as `text/plain`, CORS `*`) |
 | `ssh.pub` | SSH public key (served as `text/plain`, CORS `*`) |
 | `keys.css` | Styles |
-| `keys.js` | PT/EN strings and copy buttons |
+| `keys.js` | PT/EN strings and copy buttons. Loaded with `blocking="render"` (only works in `<head>`), so an English visitor never sees the Portuguese text first |
 | `theme.js` | Theme + language bootstrap shared with the ecosystem (`lf_theme` / `lf_lang` cookies) |
 | `icon.svg` | Site icon (a key) |
 | `_headers` | CSP (`script-src 'self'`, `style-src 'self'` with no `'unsafe-inline'`, `font-src 'self'`, `upgrade-insecure-requests`), HSTS, COOP/CORP, content types and CORS for the raw keys, `Link` hints |
