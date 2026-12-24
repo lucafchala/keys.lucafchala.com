@@ -8,6 +8,7 @@ Static page with Luca's SSH and PGP public keys. No build step; Cloudflare Pages
 - **Every `<script>` has `data-cfasync="false"`** (Cloudflare Rocket Loader).
 - **Keep the word `Chaves` in the page** — status.lucafchala.com checks for it.
 - **Scrollable code blocks** have `tabindex="0"` so keyboard users can scroll them (axe `scrollable-region-focusable`).
+- **Full name in the title** (`doc_title` in `keys.js`, PT and EN, and the `<title>`), under the heading and in the footer. Google renders the page in English, so both languages need it.
 - **SEO:** the page carries a `ProfilePage` JSON-LD block whose `Person` has `@id` `https://lucafchala.com/#person` — the same entity the homepage declares, so search engines join the two. Don't change that `@id` without changing lucafchala.com. JSON-LD is data, not script: CI's inline-script check allows `application/ld+json` only. `sitemap.xml` and the `Sitemap:` line in `robots.txt` list the single page; bump `lastmod` when the page changes.
 
 ## Album launch notice

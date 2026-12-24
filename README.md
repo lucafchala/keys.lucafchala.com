@@ -49,7 +49,7 @@ The signed statement tying these keys to Luca's accounts and domains is at [proo
 | `functions/`, `_routes.json`, `destaque.css`, `tests/` | Album launch notice (last section) |
 | `fonts/` | Self-hosted Inter + JetBrains Mono (OFL) |
 
-The page is PT-BR by default, with an EN toggle; the status monitor looks for the word `Chaves`.
+The page is PT-BR by default, with an EN toggle (the title follows it); the status monitor looks for the word `Chaves`. The full name, *Luca Ferriani Chala*, is in the title, under the heading and in the footer, which links back to lucafchala.com and to the privacy notice: people look for him by name ([hub README → Being found by name](https://github.com/lucafchala/lucafchala.com#being-found-by-name)).
 
 ## Updating a key
 
@@ -77,7 +77,7 @@ CI refuses anything inconsistent.
 
 ## Album launch notice (from fotos)
 
-When fotos.lucafchala.com launches an album with **"Destaque máximo no site"** on, this page shows a blue card at the top of its column ("TURMA 2026 · COLÉGIO SANTA CRUZ **Entre Nós** · o álbum está no ar — Ver o álbum →"). As of 2026-12-21 it is on; once it is switched off in fotos' dashboard, the page goes back to normal.
+When fotos.lucafchala.com launches an album with **"Destaque máximo no site"** on, this page shows a blue card at the top of its column ("TURMA 2026 · COLÉGIO SANTA CRUZ **Entre Nós** · o álbum está no ar — Ver o álbum →"). On phones it is a single line: the title and "Ver o álbum →". As of 2026-12-21 it is on; once it is switched off in fotos' dashboard, the page goes back to normal.
 
 - **Server-side, no script on the page.** A page whose whole job is to show key fingerprints must not run a script from another origin, and the CSP is `script-src 'self'`. `functions/_middleware.js` (only for `/`, see `_routes.json`) asks `https://fotos.lucafchala.com/api/destaque`, and if there's a launched album it inserts the strip right after `<body>` and `<link rel="stylesheet" href="/destaque.css">` in `<head>`. The CSP is unchanged.
 - **fotos' answer is foreign data:** only the title, the label and an `https:` link to a known album host (`HOSTS_DE_ALBUM`: `fotos.lucafchala.com`, `entrenos2026.com`) pass, all HTML-escaped. fotos down, slow (2 s) or answering junk → the page is served untouched.

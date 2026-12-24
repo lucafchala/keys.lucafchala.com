@@ -43,7 +43,7 @@ export function faixaHTML(d) {
   return '<aside aria-label="Aviso"><input type="checkbox" id="lfc-dq-x" class="lfc-dq-chk" aria-label="Fechar aviso">'
     + '<div class="lfc-dq">'
     + `<a class="lfc-dq-a" href="${esc(d.url)}"><span class="lfc-dq-k">${esc(d.linha || 'Novo álbum')}</span>`
-    + `<span><b>${esc(d.titulo)}</b> · o álbum está no ar</span><span class="lfc-dq-c">Ver o álbum →</span></a>`
+    + `<span><b>${esc(d.titulo)}</b><span class="lfc-dq-r"> · o álbum está no ar</span></span><span class="lfc-dq-c">Ver o álbum →</span></a>`
     + '<label class="lfc-dq-x" for="lfc-dq-x" aria-hidden="true">×</label></div></aside>';
 }
 
