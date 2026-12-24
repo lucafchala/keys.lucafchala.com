@@ -39,7 +39,7 @@ describe('a faixa', () => {
   test('vai logo depois do <body> e o CSS no <head>; sem script nem estilo inline', () => {
     const h = injeta(PAGINA, limpaDestaque(ATIVO));
     assert.match(h, /<link rel="stylesheet" href="\/destaque.css">\n<\/head><body class="a"><aside aria-label="Aviso"><input type="checkbox" id="lfc-dq-x"/);
-    assert.match(h, /<b>Entre Nós<\/b> · o álbum está no ar/);
+    assert.match(h, /<b>Entre Nós<\/b><span class="lfc-dq-r"> · o álbum está no ar<\/span>/);
     assert.doesNotMatch(h.replace(PAGINA.slice(0, 20), ''), /<script|style="|\son[a-z]+=/);
     assert.equal(injeta(h, limpaDestaque(ATIVO)), h, 'não põe duas vezes');
     const comPular = PAGINA.replace('<body class="a">', '<body class="a">\n<a class="skip" href="#main">Pular</a>');

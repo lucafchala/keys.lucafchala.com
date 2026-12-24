@@ -13,4 +13,10 @@
 .lfc-dq-a:hover .lfc-dq-c { text-decoration: underline; }
 .lfc-dq-x { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0; color: #c5cbe6; font-size: 20px; line-height: 1; cursor: pointer; }
 .lfc-dq-a:focus-visible, .lfc-dq-chk:focus-visible + .lfc-dq .lfc-dq-x { outline: 2px solid #f9de4b; outline-offset: -4px; }
+/* No celular, uma linha só: o título já diz a turma, e "Ver o álbum" já diz que
+   ele está no ar. Com tudo, a faixa tomava quatro linhas. */
+@media (max-width: 480px) {
+  .lfc-dq-k, .lfc-dq-r { display: none; }
+  .lfc-dq-a { padding: 8px 44px 8px 12px; }
+}
 @media print { .lfc-dq, .lfc-dq-chk { display: none !important; } }
