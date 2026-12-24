@@ -37,6 +37,7 @@ The signed statement tying these keys to Luca's accounts and domains is at [proo
 | File | What |
 |---|---|
 | `index.html` | The page: key blocks, fingerprints, copy buttons, commands, collapsible full armored key |
+| `404.html` | Wrong address, with a real 404. Without it, Cloudflare Pages answers the homepage with a 200 |
 | `pgp.asc` | Armored PGP public key (served as `text/plain`, CORS `*`) |
 | `ssh.pub` | SSH public key (served as `text/plain`, CORS `*`) |
 | `keys.css` | Styles |
