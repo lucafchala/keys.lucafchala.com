@@ -50,7 +50,8 @@
     }
     </script>
     <script data-cfasync="false" src="/theme.js"></script>
-    <script data-cfasync="false" src="/keys.js" defer></script>
+    <!-- blocking="render": without it an English visitor saw the page in Portuguese first. -->
+    <script data-cfasync="false" src="/keys.js" defer blocking="render"></script>
 </head>
 <body>
     <a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
