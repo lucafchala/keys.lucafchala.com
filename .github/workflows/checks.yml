@@ -94,3 +94,6 @@ jobs:
         run: |
           for f in functions/*.js functions/_lib/*.js; do node --check "$f" || exit 1; done
           node --test tests/destaque.test.mjs
+
+      - name: Theme and language follow a choice made on another site
+        run: node --check theme.js && node --test tests/theme.test.mjs

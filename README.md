@@ -42,7 +42,7 @@ The signed statement tying these keys to Luca's accounts and domains is at [proo
 | `ssh.pub` | SSH public key (served as `text/plain`, CORS `*`) |
 | `keys.css` | Styles |
 | `keys.js` | PT/EN strings and copy buttons. Loaded with `blocking="render"` (only works in `<head>`), so an English visitor never sees the Portuguese text first |
-| `theme.js` | Theme + language bootstrap shared with the ecosystem (`lf_theme` / `lf_lang` cookies) |
+| `theme.js` | Theme + language bootstrap shared with the ecosystem (`lf_theme` / `lf_lang` cookies). A page that returns without reloading (Back button, a tab left open) reads the cookies again; `tests/theme.test.mjs` |
 | `icon.svg` | Site icon (a key) |
 | `_headers` | CSP (`script-src 'self'`, `style-src 'self'` with no `'unsafe-inline'`, `font-src 'self'`, `upgrade-insecure-requests`), HSTS, COOP/CORP, content types and CORS for the raw keys, `Link` hints |
 | `robots.txt`, `sitemap.xml` | Discovery; bump `lastmod` when the page changes |
