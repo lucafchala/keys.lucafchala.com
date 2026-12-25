@@ -49,6 +49,8 @@ The signed statement tying these keys to Luca's accounts and domains is at [proo
 | `functions/`, `_routes.json`, `destaque.css`, `tests/` | Album launch notice (last section) |
 | `fonts/` | Self-hosted Inter + JetBrains Mono (OFL) |
 
+Printed or saved as PDF, the page comes out black on white in both themes, without the buttons (end of `keys.css`): a paper copy of the keys has to be readable.
+
 The page is PT-BR by default, with an EN toggle (the title follows it); the status monitor looks for the word `Chaves`. The full name, *Luca Ferriani Chala*, is in the title, under the heading and in the footer, which links back to lucafchala.com and to the privacy notice: people look for him by name ([hub README → Being found by name](https://github.com/lucafchala/lucafchala.com#being-found-by-name)).
 
 ## Updating a key

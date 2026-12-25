@@ -85,3 +85,10 @@ header { margin-bottom: 44px; animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1)
 /* 404.html */
 .link-404 { color: var(--accent); }
 .en-404 { color: var(--muted); margin-top: 10px; }
+
+/* On paper the browser drops the background, and the light text of the dark theme came out pale grey. */
+@media print {
+    :root, [data-theme="light"] { --bg: #fff; --ctrl-bg: #fff; --text: #000; --muted: #444; --accent: #6a4818; --accent-dim: #999; --border: #ccc; --border-strong: #999; color-scheme: light; }
+    .controls-inner, .skip, button { display: none !important; }
+    .cmd code { white-space: normal; overflow-wrap: anywhere; }
+}
